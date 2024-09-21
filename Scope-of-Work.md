@@ -1,0 +1,37 @@
+# Project Title
+Trivia Game
+
+# Team
+Cam Suess
+
+# Project Objective
+Develop a fully functional multiplayer trivia game using python and a third party trivia api. The game will allow many clients to connect at once and have the ability to choose to play solo, compete against random players, or invite friends to play a game together.
+
+# Scope
+* Inclusions: server.py file, client.py file, trivia api interfacing, player account creation, adding/removing friends, solo game creation, multiplayer game creation with random players, multiplay game creation with friends
+* Exclusions: GUI (might add if time permits)
+
+# Deliverables
+* Fully functional server.py file
+* Fully functional client.py file
+* Completed SOW wiki page
+
+# Timeline
+* Sprint 0: 9/22/24 - Created GitHib repository for the project and included a README / SOW wiki page outlining the project details (1 Hour)
+
+# Technical Requirements
+* Hardware - Macbook Air
+* Software - VSCode, Python, GitHub
+
+# Assumptions
+* We already have access to the necessary resources to make the game successful
+* I will not need to pay for api access for trivia questions / answers
+
+# Roles and Responsibilities
+* Cam - lead developer, tester, project manager
+
+# Communication Plan
+N/A since I am working alone
+
+# Additional Notes
+

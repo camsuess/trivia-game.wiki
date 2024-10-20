@@ -19,6 +19,7 @@ Develop a fully functional multiplayer trivia game using python and a third part
 ## Timeline
 * Sprint 0: 9/22/24 - Created GitHib repository for the project and included a README / SOW wiki page outlining the project details (1 Hour)
 * Sprint 1: 10/6/24 - Implemented the core of the server.py and client.py files with basic functionality of sending a single question to connected clients and receiving their responses (3 hours)
+* Sprint 2: 10/20/24 - Added a basic message class to be modified in the future for various gameplay functionality. Also reworked the client and server files to use the basic implementation and included notifications for when players enter/leave the server. Added a scoring mechanism.
 
 ## Technical Requirements
 * Hardware - Macbook Air

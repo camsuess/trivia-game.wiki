@@ -26,6 +26,7 @@ Develop a fully functional multiplayer trivia game using python and a third part
 * Sprint 4: 11/17/24 - Work solely on fixing the issue with both clients not receiving the same question:
 * 1. After extensive refactoring I've added multi threading on the client side to allow clients to both receive messages from the server and send messages to the server at the same time. I am still having issues with this. I think that my custom Message class is not handling data very well and buffered data is being lost leading to clients getting stuck in the game loop.
 * 2. I plan on working on this more but may abandon the custom Message class if I am unable to figure it out. 
+* 3. I have a lot of the functionality built out for Sprint 4 but until I figure out the data loss issue with my message passing I won't be able to test those features consistently. A lot of the methods are placeholders with simple logic that makes sense based on previous features that I can test such as the menu system and fetching/sending questions. 
 
 ## Technical Requirements
 * Hardware - Macbook Air

@@ -23,6 +23,9 @@ Develop a fully functional multiplayer trivia game using python and a third part
 * Sprint 3: 11/3/24 - Did a bunch of refactoring since last sprint:
 * 1. Refactored message class to more closely follow the example in the lab and encode / decode messages in json objects. This implementation allows both the server and client to use the message class and the "action" can be set to determine the usage of the message.
 * 2. Added a GameRoom class to server.py to allow players to create/join public/private game rooms. This will need to be worked on more but the basic functionality is there. Currently the public games function more closely to how I want private servers to function. I need to add the logic for players wanting to join public games to search through public games that exist and havent started yet. Once I have the creation of public/private servers working properly I can work more on the questions. In my previous build I had a semi-functional game flow working. Refactoring to allow for different game room types took priority this sprint after I decided to add it.
+* Sprint 4: 11/17/24 - Work solely on fixing the issue with both clients not receiving the same question:
+* 1. After extensive refactoring I've added multi threading on the client side to allow clients to both receive messages from the server and send messages to the server at the same time. I am still having issues with this. I think that my custom Message class is not handling data very well and buffered data is being lost leading to clients getting stuck in the game loop.
+* 2. I plan on working on this more but may abandon the custom Message class if I am unable to figure it out. 
 
 ## Technical Requirements
 * Hardware - Macbook Air

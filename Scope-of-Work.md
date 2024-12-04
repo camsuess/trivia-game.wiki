@@ -27,6 +27,12 @@ Develop a fully functional multiplayer trivia game using python and a third part
 * 1. After extensive refactoring I've added multi threading on the client side to allow clients to both receive messages from the server and send messages to the server at the same time. I am still having issues with this. I think that my custom Message class is not handling data very well and buffered data is being lost leading to clients getting stuck in the game loop.
 * 2. I plan on working on this more but may abandon the custom Message class if I am unable to figure it out. 
 * 3. I have a lot of the functionality built out for Sprint 4 but until I figure out the data loss issue with my message passing I won't be able to test those features consistently. A lot of the methods are placeholders with simple logic that makes sense based on previous features that I can test such as the menu system and fetching/sending questions. 
+* Sprint 5: 12/4/24 - Worked on removing custom Message class and finished error handling/testing
+* 1. I decided to abandon my custom Message class since I was unable to figure out the data buffering issue and needed to focus on getting the gameplay to function correctly. Once I was able to move the json encoding/decoding into the client/server files themselves the data buffering was no longer and issue and I was able to flesh out the gameplay.
+* 2. I implemented error handling for both the server and client allowing clients to connect/disconnect gracefully and notify affected players accordingly, notifies players when they try an invalid input, and helpful messages for the user.
+* 3. I did rigorous testing of the game using different combinations of clients.
+* 4. Security/Risk Evaluation:
+- One security issue is that my messaging is not encrypted so messages that are passed from client to server could be read by an attacker. However, none of the messages would contain any sensitive information except if the user decided to use sensitive information as their username. Adding encryption or logic to not allow user to input certain things like a SSN as their username would help. I also don't have any mechanisms set up to help with DDOS attacks so the server could be overwhelmed if someone didn't want anyone else to play trivia for some reason. 
 
 ## Technical Requirements
 * Hardware - Macbook Air

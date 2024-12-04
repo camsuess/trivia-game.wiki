@@ -5,10 +5,10 @@ Trivia Game
 Cam Suess
 
 ## Project Objective
-Develop a fully functional multiplayer trivia game using python and a third party trivia api. The game will allow many clients to connect at once and have the ability to choose to play solo, compete against random players, or invite friends to play a game together.
+Develop a fully functional multiplayer trivia game using python and a third party trivia api. The game will allow many clients to connect at once and have the ability to either create a game lobby or join an existing game lobby.
 
 ## Scope
-* Inclusions: server.py file, client.py file, trivia api interfacing, player account creation, adding/removing friends, solo game creation, multiplayer game creation with random players, multiplay game creation with friends
+* Inclusions: server.py file, client.py file, trivia api interfacing, player username creation, multiplayer game creation with random players
 * Exclusions: GUI (might add if time permits)
 
 ## Deliverables

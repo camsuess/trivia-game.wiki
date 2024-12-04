@@ -32,6 +32,7 @@ Develop a fully functional multiplayer trivia game using python and a third part
 * 2. I implemented error handling for both the server and client allowing clients to connect/disconnect gracefully and notify affected players accordingly, notifies players when they try an invalid input, and helpful messages for the user.
 * 3. I did rigorous testing of the game using different combinations of clients.
 * 4. Security/Risk Evaluation:
+
 One security issue is that my messaging is not encrypted so messages that are passed from client to server could be read by an attacker. However, none of the messages would contain any sensitive information except if the user decided to use sensitive information as their username. Adding encryption or logic to not allow user to input certain things like a SSN as their username would help. I also don't have any mechanisms set up to help with DDOS attacks so the server could be overwhelmed if someone didn't want anyone else to play trivia for some reason. 
 
 ## Technical Requirements
